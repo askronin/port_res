@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Resume — Ronit Gupta" />
+    <title>Ronit Gupta — Resume</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__inner">
+        <div class="header__title">
+          <h1>Ronit Gupta</h1>
+          <p>Resume</p>
+        </div>
+        <div class="header__actions">
+          <a
+            href="resume.pdf"
+            download="Ronit_Gupta_Resume.pdf"
+            class="btn btn--primary"
+          >
+            Download PDF
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="viewer">
+      <div class="viewer__loading" id="loading">Loading resume…</div>
+      <div class="viewer__error hidden" id="error">
+        <p>Could not load the resume. Please try again or use the download button.</p>
+      </div>
+      <div class="viewer__canvas-wrap hidden" id="canvas-wrap"></div>
+    </main>
+
+    <script src="viewer.js" type="module"></script>
+  </body>
+</html>
